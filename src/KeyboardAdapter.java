@@ -19,6 +19,8 @@ public class KeyboardAdapter implements ControllerInput {
                 return "Движение вправо";
             case "SPACE":
                 return "Прыжок";
+            case "E":
+                return "Взаимодействие";
             default:
                 throw new IllegalArgumentException(
                         "Неизвестная клавиша: " + key

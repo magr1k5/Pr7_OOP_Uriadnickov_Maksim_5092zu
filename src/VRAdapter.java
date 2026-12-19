@@ -19,6 +19,8 @@ public class VRAdapter implements ControllerInput {
                 return "Движение вправо";
             case "JUMP":
                 return "Прыжок";
+            case "INTERACT":
+                return "Взаимодействие";
             default:
                 throw new IllegalArgumentException(
                         "Неизвестный жест VR: " + gesture

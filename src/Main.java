@@ -76,6 +76,9 @@ public class Main {
         ControllerInput vrInput = new VRAdapter("JUMP");
         engine.processInput(vrInput);
 
+        System.out.println("\n--- Взаимодействие в выбранном режиме ---");
+        engine.processInput(new KeyboardAdapter("E"));
+
         // Проверяем обработку неправильного сигнала
         System.out.println("\n--- Проверка ошибки адаптера ---");
 

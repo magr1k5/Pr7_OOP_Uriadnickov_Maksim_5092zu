@@ -19,6 +19,8 @@ public class GamepadAdapter implements ControllerInput {
                 return "Движение вправо";
             case "A_BUTTON":
                 return "Прыжок";
+            case "X_BUTTON":
+                return "Взаимодействие";
             default:
                 throw new IllegalArgumentException(
                         "Неизвестный сигнал геймпада: " + signal

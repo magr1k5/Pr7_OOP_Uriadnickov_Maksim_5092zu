@@ -103,7 +103,8 @@ public class GameEngine {
                         || command.equals("Движение назад")
                         || command.equals("Движение влево")
                         || command.equals("Движение вправо")
-                        || command.equals("Прыжок")) {
+                        || command.equals("Прыжок")
+                        || command.equals("Взаимодействие")) {
                     System.out.println("Приключение: выполнена команда — " + command);
                 } else {
                     System.out.println("Эта команда недоступна в режиме ADVENTURE.");
